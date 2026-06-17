@@ -1,0 +1,11 @@
+---Models in module 'partner_aging'---
+---Fields in module 'partner_aging'---
+---XML records in module 'partner_aging'---
+NEW ir.actions.act_window: partner_aging.action_customer_aging_list
+NEW ir.actions.act_window: partner_aging.action_supplier_aging_list
+DEL ir.actions.act_window: partner_aging.action_customer_aging_tree
+DEL ir.actions.act_window: partner_aging.action_supplier_aging_tree
+NEW ir.ui.view: partner_aging.view_customer_aging_ad_list
+NEW ir.ui.view: partner_aging.view_supplier_aging_ad_list
+DEL ir.ui.view: partner_aging.view_customer_aging_ad_tree
+DEL ir.ui.view: partner_aging.view_supplier_aging_ad_tree
