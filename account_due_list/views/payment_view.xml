@@ -152,7 +152,7 @@
                 <field name="analytic_distribution" />
                 <field name="partner_ref" />
                 <field name="payment_term_id" />
-                <group expand="0" string="Group By">
+                <group>
                     <filter
                         string="Partner"
                         domain="[]"
